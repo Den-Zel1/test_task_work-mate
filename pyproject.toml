@@ -1,0 +1,23 @@
+[project]
+name = "test-task-work-mate"
+version = "0.1.0"
+description = "CLI инструмент для анализа метрик YouTube видео"
+readme = "README.md"
+requires-python = ">=3.12"
+# ВАЖНО: эта строка говорит uv, что нам не нужно собирать wheel-пакет
+dynamic = []
+
+dependencies = [
+    "tabulate>=0.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-cov>=4.1.0",
+]
+
+# Чтобы uv не пытался строить проект как библиотеку
+[tool.uv]
+package = false
+

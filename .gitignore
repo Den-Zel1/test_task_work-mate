@@ -1,0 +1,24 @@
+# --- Для uv ---
+# Папка виртуального окружения
+.venv/
+# Кэш uv (если используется локально)
+.uv/
+
+# --- Стандартный Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# --- Инструменты и IDE ---
+.idea/
+.vscode/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
